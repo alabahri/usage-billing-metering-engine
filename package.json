@@ -1,0 +1,41 @@
+{
+  "name": "usage-billing-metering-engine",
+  "version": "1.0.0",
+  "description": "High-integrity fintech & AI usage metering engine using integer micro-USD arithmetic, double-entry SQLite WAL ledger invariants, atomic overdraft serialization, idempotent event ingestion, and HMAC webhook verification.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "bench": "tsx benchmarks/ledger-bench.ts"
+  },
+  "keywords": [
+    "fintech",
+    "billing",
+    "usage-metering",
+    "double-entry-ledger",
+    "idempotency",
+    "sqlite",
+    "typescript",
+    "backend"
+  ],
+  "author": "Ala Bahri",
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@vitest/coverage-v8": "^3.1.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}
