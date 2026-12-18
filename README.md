@@ -27,8 +27,6 @@ Captured directly from [`benchmarks/ledger-bench.ts`](benchmarks/ledger-bench.ts
 
 ## Architecture & Double-Entry Flow
 
-![Architecture](docs/architecture.png)
-
 ```mermaid
 flowchart LR
   EV[POST /v1/events/meter] --> PR[BigInt Micro-USD Graduated Tier Engine]
